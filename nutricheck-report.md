@@ -81,6 +81,17 @@ In the output,A text-to-speech search word is pronounced in the output and the i
 
 Output:
 
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/loginpage.PNG)
+**login page**
+
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/registerpage.PNG)
+**registration page**
+
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/searchpage.PNG)
+**Search page**
+
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/searchresult.PNG)
+**Search result**
  
 
 
