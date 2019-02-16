@@ -80,7 +80,7 @@ On submitting the search, the IBM speech to text gets activated and provides the
 
 In the output,A text-to-speech search word is pronounced in the output and the item name ,calories and weight are displayed in the search window.
 
-Output:
+**Output:**
 
 ![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/loginpage.PNG)
 **login page**
@@ -94,5 +94,5 @@ Output:
 ![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/searchresult.PNG)
 **Search result**
  
-
+**References**
 
