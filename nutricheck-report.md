@@ -29,7 +29,7 @@ Installed bootstrap and	angular	in the project using NPM.
 Created	a service called Hostservices to use the API services in the project.
 Imported Httpclient class and created methods to use the API services
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/hostserviceservicets.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/hostserviceservicets.PNG)
 
 Created the necessary child components : login,register and search
 
@@ -46,35 +46,35 @@ If a new user try to access the application, he need to register and can sign in
 **Login component**
 Here the signup button was linked to a register page to fill the signup details to store them in browser local storage.
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/login%20component%20html.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/login%20component%20html.PNG)
 **Login.component.html**
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/login%20component%20ts.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/login%20component%20ts.PNG)
 **Login.component.ts**
 
 **Registration component**
 Once the details are provided, They get saved in the local storage.
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/register%20component%20html.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/register%20component%20html.PNG)
 **registration.component.Html**
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/register%20component%20ts.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/register%20component%20ts.PNG)
 **registration.component.ts**
 
 To check the local storage variable in the browser console.
 click F12 to show the browser console --> application-->Local storage
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/local%20storage.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/local%20storage.PNG)
 **Browser local storage**
 
 On login with the stored variables, The application redirects to search component.
 
 On submitting the search, the IBM speech to text gets activated and provides the voice output in the browser window for the search words
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/search%20component%20html.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/search%20component%20html.PNG)
 **search.component.html**
 
-![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/search%20component%20ts.PNG)
+![GitHub](https://raw.githubusercontent.com/Tejadevarapalli/nutriapp/master/project2/search%20component%20ts.PNG)
 **search.component.ts**
 
 In the output,A text-to-speech search word is pronounced in the output and the item name ,calories and weight are displayed in the search window.
