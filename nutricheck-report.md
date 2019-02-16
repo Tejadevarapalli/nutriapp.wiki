@@ -1,7 +1,8 @@
 
-Lab Report-3
+**Lab Report-3**
 
-Student 1: Rahul Dhamerla – 16282037 Student-2: Teja Devarapalli - 16282634
+**Student 1:** Rahul Dhamerla – 16282037 
+**Student-2:** Teja Devarapalli - 16282634
 
 Assignment: 1.Create login and register pages and implement local storage functionality on the register page.A user needs to login to view the home page with part-2.
 
